@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <!-- Red segment (top) -->
+  <path d="M128,128 L128,0 A128,128 0 0,1 238.85,192 Z" fill="#EA4335"/>
+  <!-- Yellow segment (bottom-right) -->
+  <path d="M128,128 L238.85,192 A128,128 0 0,1 17.15,192 Z" fill="#FBBC05"/>
+  <!-- Green segment (bottom-left) -->
+  <path d="M128,128 L17.15,192 A128,128 0 0,1 128,0 Z" fill="#34A853"/>
+  <!-- White separator ring -->
+  <circle cx="128" cy="128" r="76" fill="white"/>
+  <!-- Blue center circle -->
+  <circle cx="128" cy="128" r="54" fill="#4285F4"/>
+</svg>
